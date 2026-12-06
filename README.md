@@ -144,15 +144,13 @@ FROM user_activity;
 
 ---
 
-## 👤 About
+## 👤 Author
 
-### **Ayush Ghagre**
+**Ayush Ghagre**  
+Data Analyst | Power BI · SQL · Python · Excel · Tableau
 
-**Data Analyst | SQL • Python • Power BI • Excel**
-
-**LinkedIn:** [linkedin.com/in/ayush-ghagre](https://www.linkedin.com/in/ayush-ghagre/)
-
-**GitHub:** [github.com/AyushGhagre-09](https://github.com/AyushGhagre-09)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat&logo=github)](https://github.com/)
 
 > "The best way to master SQL is to solve real-world problems."
 
